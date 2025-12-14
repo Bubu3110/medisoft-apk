@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_surface"
+    tools:context=".ui.IncidentesActivity"
+    tools:ignore="TouchTargetSizeCheck">
+
+    <!-- Toolbar con flecha de volver -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbarIncidentes"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/md_primary"
+        android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar"
+        app:title="Nuevo incidente"
+        app:titleTextColor="@android:color/white"
+        app:navigationIcon="@drawable/ic_back_arrow" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:layout_marginTop="?attr/actionBarSize">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <TextView
+                android:id="@+id/tvSubtituloIncidente"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/incidente_subtitulo"
+                android:textSize="14sp"
+                android:textColor="@color/md_on_surface_variant"
+                android:layout_marginBottom="16dp" />
+
+            <!-- TÍTULO -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilTitulo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etTitulo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:hint="@string/incidente_titulo"
+                    android:inputType="textCapSentences"
+                    tools:ignore="SpeakableTextPresentCheck" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- MOTIVO -->
+            <TextView
+                android:id="@+id/tvMotivoLabel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/incidente_motivo"
+                android:textSize="14sp"
+                android:textColor="@color/md_on_surface"
+                android:layout_marginTop="16dp" />
+
+            <Spinner
+                android:id="@+id/spMotivo"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:padding="8dp"
+                android:background="@drawable/bg_spinner" />
+
+            <!-- TIPO -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilTipo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etTipo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:hint="@string/incidente_tipo"
+                    android:inputType="textCapSentences"
+                    tools:ignore="SpeakableTextPresentCheck" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- DESCRIPCIÓN -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilDescripcion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/etDescripcion"
+                    android:layout_width="match_parent"
+                    android:layout_height="140dp"
+                    android:gravity="top"
+                    android:minLines="5"
+                    android:hint="@string/incidente_descripcion"
+                    android:inputType="textMultiLine"
+                    tools:ignore="SpeakableTextPresentCheck" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- ADJUNTAR -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAdjuntar"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="@string/incidente_adjuntar"
+                android:layout_marginTop="16dp"
+                app:backgroundTint="@color/md_surface_variant"
+                android:textColor="@color/md_on_surface" />
+
+            <TextView
+                android:id="@+id/tvAdjuntoNombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/incidente_adjunto_vacio"
+                android:textSize="12sp"
+                android:textColor="@color/md_on_surface_variant"
+                android:layout_marginTop="4dp" />
+
+            <!-- BOTONES -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="24dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnGuardarIncidente"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="@string/incidente_guardar"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/white"
+                    app:backgroundTint="@color/md_primary"
+                    app:cornerRadius="12dp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnMisIncidentes"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="@string/incidente_mis"
+                    android:textStyle="bold"
+                    android:textColor="@android:color/white"
+                    android:layout_marginTop="12dp"
+                    app:backgroundTint="@color/md_primary"
+                    app:cornerRadius="12dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

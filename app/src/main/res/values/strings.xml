@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">Medisoft Mobile</string>
+
+    <!-- Login -->
+    <string name="login">Iniciar Sesión</string>
+    <string name="email">Email</string>
+    <string name="password">Contraseña</string>
+    <!-- Ahora lo uso para CUIL CUIT o DNI del titular de la cuenta -->
+    <string name="dni">DNI / CUIT / CUIL</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="no_account">¿No tenés cuenta? Registrate</string>
+    <string name="welcome">¡Bienvenido!</string>
+    <string name="error_login">Error al iniciar sesión</string>
+    <string name="toggle_language">ES / EN</string>
+    <string name="already_have_account">¿Ya tenés cuenta? Iniciar Sesión</string>
+
+    <!-- Subtítulo del login -->
+    <string name="login_subtitle">Software de gestión para empresas de salud</string>
+
+    <!-- Registro -->
+    <string name="register">Registrarse</string>
+    <string name="register_title">Crear cuenta</string>
+    <!-- Acá aclaro que es la razón social o el nombre de la empresa cliente -->
+    <string name="full_name">Razón social / Empresa</string>
+    <string name="phone">Teléfono</string>
+    <string name="confirm_password">Confirmar contraseña</string>
+
+    <!-- Home / navegación principal -->
+    <string name="home_title">Bienvenido a Medisoft</string>
+    <string name="logout">Cerrar sesión</string>
+    <string name="logout_tap">Cerrar sesión</string>
+
+    <string name="facturas">Facturas</string>
+    <string name="pagos">Pagos</string>
+    <string name="soporte">Soporte</string>
+    <string name="perfil">Perfil</string>
+    <string name="incidentes">Incidentes</string>
+    <string name="chatbot">Chatbot</string>
+    <string name="ayuda">Ayuda</string>
+
+    <!-- Perfil -->
+    <string name="perfil_titulo">Mi perfil</string>
+    <string name="perfil_guardar">Guardar cambios</string>
+    <string name="perfil_telefono_label">Teléfono</string>
+    <string name="perfil_error_telefono">Ingresá un teléfono válido</string>
+    <string name="perfil_actualizado">Teléfono actualizado correctamente</string>
+
+    <string name="perfil_nombre_empresa">Nombre / Razón social</string>
+    <string name="perfil_cuit">CUIT</string>
+    <string name="perfil_calle">Calle</string>
+    <string name="perfil_numero">Número</string>
+    <string name="perfil_localidad">Localidad</string>
+    <string name="perfil_provincia">Provincia</string>
+    <string name="perfil_pais">País</string>
+
+    <!-- Perfil - Errores y estados -->
+    <string name="guardando">Guardando…</string>
+    <string name="error_sesion_invalida">Error: sesión inválida</string>
+    <string name="error_procesar_respuesta">Error al procesar respuesta</string>
+    <string name="error_servidor">Error del servidor (%d)</string>
+    <string name="error_conexion">Error de conexión</string>
+
+    <!-- Genérico -->
+    <string name="volver">Volver</string>
+
+    <!-- Pagos -->
+    <string name="pagos_instruccion">
+        Escaneá el código QR o realizá una transferencia al alias micaeladaniela.mp para pagar tu factura.
+    </string>
+    <string name="pagos_qr_titulo">Código QR de pago</string>
+    <string name="pagos_qr_descripcion">
+        Código QR para realizar el pago desde tu billetera o banco.
+    </string>
+    <string name="pagos_qr_detalle">
+        Podés usar el QR o hacer una transferencia al alias micaeladaniela.mp. Una vez realizada la transferencia, marcá el pago como realizado desde esta pantalla. La confirmación será verificada por el área administrativa de Medisoft.
+    </string>
+    <string name="pagos_marcar_realizado">Marcar transferencia realizada</string>
+
+    <!-- Historial de pagos -->
+    <string name="historial_pagos_titulo">Historial de pagos</string>
+    <string name="historial_pagos_descripcion">
+        Acá podés ver el estado de los pagos registrados: pendientes, aprobados o rechazados.
+    </string>
+    <string name="factura_pagar">Pagar</string>
+
+    <!-- Incidentes -->
+    <string name="incidente_subtitulo">Completá los datos para registrar un incidente</string>
+    <string name="incidente_titulo">Título</string>
+    <string name="incidente_motivo">Motivo</string>
+    <string name="incidente_tipo">Tipo (Funcional, Técnica, Administrativa)</string>
+    <string name="incidente_descripcion">Descripción</string>
+    <string name="incidente_adjuntar">Adjuntar imagen o documento</string>
+    <string name="incidente_adjunto_vacio">Ningún archivo seleccionado</string>
+    <string name="incidente_guardar">Registrar incidente</string>
+    <string name="incidente_mis">Mis incidentes</string>
+
+    <!-- Olvidaste tu contraseña -->
+    <string name="forgot_password_title">¿Olvidaste tu contraseña?</string>
+    <string name="forgot_password_subtitle">
+        Ingresá el email con el que estás registrado y te voy a enviar un correo con los pasos para restablecer tu contraseña.
+    </string>
+    <string name="forgot_password_button">Enviar instrucciones</string>
+    <string name="forgot_password_back_to_login">Volver al inicio de sesión</string>
+
+    <!-- Ayuda -->
+    <string name="imagen_ayuda">Imagen de ayuda</string>
+    <string name="carrusel_ayuda">Carrusel de ayuda</string>
+    <string name="indicador_carrusel">Indicador de página del carrusel</string>
+    <string name="preguntas_frecuentes">Preguntas Frecuentes</string>
+</resources>
+

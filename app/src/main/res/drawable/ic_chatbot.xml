@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Cabeza circular del chatbot -->
+    <path
+        android:fillColor="#0BA89B"
+        android:pathData="M12,7
+                          c-2.209,0 -4,1.791 -4,4
+                          s1.791,4 4,4
+                          s4,-1.791 4,-4
+                          s-1.791,-4 -4,-4z" />
+
+    <!-- Ojos (cuadrados pequeños, bien centrados) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,11h1.2v1.2H10zM12.8,11h1.2v1.2h-1.2z" />
+
+    <!-- Cuerpo / barra de mensaje -->
+    <path
+        android:fillColor="#0BA89B"
+        android:pathData="M6,17h9v2H6z" />
+
+    <!-- Flecha de envío de mensaje -->
+    <path
+        android:fillColor="#0BA89B"
+        android:pathData="M15,17h2v-1.2l3,2.2l-3,2.2V19h-2v-2z" />
+</vector>
+

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Layout de la pantalla de Pagos - Versión simplificada.
+
+    Solo muestra el botón de MercadoPago para pagar.
+    El monto ya lo vio el usuario en la pantalla de Facturas.
+
+
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="@color/md_surface"
+    tools:context=".ui.PagosActivity">
+
+    <!-- ========================================
+         TÍTULO DE LA PANTALLA
+         ======================================== -->
+    <TextView
+        android:id="@+id/tvPagosTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="💳 Pagar Factura"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/md_primary"
+        android:layout_marginBottom="16dp" />
+
+    <!-- ========================================
+         ALIAS PARA TRANSFERENCIAS
+         ======================================== -->
+    <TextView
+        android:id="@+id/tvPagosDescripcion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Alias para transferencias:\nmicaeladanielab.mp"
+        android:textSize="16sp"
+        android:textColor="@color/md_on_surface"
+        android:gravity="center"
+        android:layout_marginBottom="12dp" />
+
+    <!-- ========================================
+         TEXTO ENVIAR COMPROBANTE
+         ======================================== -->
+    <TextView
+        android:id="@+id/tvEnviarComprobante"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="📧 Enviá el comprobante a:\ncontacto@medisoft.com.ar"
+        android:textSize="14sp"
+        android:textColor="@color/md_on_surface_variant"
+        android:gravity="center"
+        android:layout_marginBottom="40dp" />
+
+    <!-- ========================================
+         TARJETA MERCADOPAGO
+         ======================================== -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="8dp"
+        app:cardBackgroundColor="#009EE3"
+        android:layout_marginBottom="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:gravity="center_horizontal">
+
+            <!-- Logo MercadoPago -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MercadoPago"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@android:color/white"
+                android:layout_marginBottom="8dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pagá con tarjeta de crédito, débito o dinero en cuenta"
+                android:textSize="14sp"
+                android:textColor="@android:color/white"
+                android:alpha="0.9"
+                android:gravity="center"
+                android:layout_marginBottom="20dp" />
+
+            <!-- Botón pagar -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnMarcarPago"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="💳 PAGAR AHORA"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#009EE3"
+                app:cornerRadius="12dp"
+                app:backgroundTint="@android:color/white"
+                style="@style/Widget.MaterialComponents.Button" />
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- ========================================
+         TEXTO DE SEGURIDAD
+         ======================================== -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔒 Pago 100% seguro"
+        android:textSize="14sp"
+        android:textColor="@color/md_on_surface_variant"
+        android:layout_marginBottom="40dp" />
+
+    <!-- ========================================
+         BOTÓN VOLVER
+         ======================================== -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVolverInicioPagos"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:text="← Volver a Facturas"
+        android:textSize="16sp"
+        android:textColor="@color/md_primary"
+        app:cornerRadius="12dp"
+        app:backgroundTint="@android:color/transparent"
+        app:strokeColor="@color/md_primary"
+        app:strokeWidth="2dp"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton" />
+
+</LinearLayout>

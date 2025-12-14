@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Theme general de toda la app -->
+    <style name="Theme.MedisoftMobile" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorPrimaryVariant">@color/md_primary</item>
+        <item name="colorOnPrimary">@color/md_on_primary</item>
+
+        <item name="colorSecondary">@color/md_primary</item>
+        <item name="colorOnSecondary">@color/md_on_primary</item>
+
+        <item name="colorSurface">@color/md_surface</item>
+        <item name="colorOnSurface">@color/md_on_surface</item>
+
+        <item name="android:colorBackground">@color/md_background</item>
+
+        <item name="colorError">@color/md_error</item>
+        <item name="colorOnError">@color/md_on_error</item>
+
+        <!-- Status bar del mismo color que el primary -->
+        <item name="android:statusBarColor" tools:targetApi="l">@color/md_primary</item>
+
+        <!-- Estilo base de TextView en la app -->
+        <item name="android:textViewStyle">@style/Widget.MedisoftMobile.TextView</item>
+
+        <!-- TextInput con outlined box -->
+        <item name="textInputStyle">@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox</item>
+    </style>
+
+    <!-- Theme que uso SOLO para el launcher (SplashActivity).
+         Acá aplico el truco para que NO se vea el splash del sistema. -->
+    <style name="Theme.MedisoftMobile.Launcher" parent="Theme.MedisoftMobile">
+        <!-- Fondo del splash (drawable con mi logo y colores) -->
+        <item name="android:windowBackground">@drawable/splash_background</item>
+
+        <!-- Truco para evitar el doble splash -->
+        <item name="android:windowDisablePreview">true</item>
+
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- Estilo de texto genérico -->
+    <style name="Widget.MedisoftMobile.TextView" parent="TextAppearance.MaterialComponents.Body1" />
+
+</resources>

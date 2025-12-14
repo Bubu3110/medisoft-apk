@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?attr/colorSurface">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/md_primary"
+        app:title="@string/perfil_titulo"
+        app:titleTextColor="@android:color/white"
+        app:navigationIcon="@drawable/ic_back_arrow"
+        app:navigationIconTint="@android:color/white" />
+
+    <!-- Contenido scrolleable -->
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Nombre / Razón social (solo lectura) -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etNombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/perfil_nombre_empresa"
+                android:enabled="false"
+                android:padding="14dp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textColorHint="?android:attr/textColorHint" />
+
+            <!-- CUIT (solo lectura) -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etCuit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/perfil_cuit"
+                android:enabled="false"
+                android:padding="14dp"
+                android:layout_marginTop="12dp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textColorHint="?android:attr/textColorHint" />
+
+            <!-- Email (solo lectura) -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/email"
+                android:enabled="false"
+                android:padding="14dp"
+                android:layout_marginTop="12dp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textColorHint="?android:attr/textColorHint" />
+
+            <!-- Calle (solo lectura) -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etCalle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/perfil_calle"
+                android:enabled="false"
+                android:padding="14dp"
+                android:layout_marginTop="12dp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textColorHint="?android:attr/textColorHint" />
+
+            <!-- Número (solo lectura) -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etNumero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/perfil_numero"
+                android:enabled="false"
+                android:padding="14dp"
+                android:layout_marginTop="12dp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textColorHint="?android:attr/textColorHint" />
+
+            <!-- Localidad (solo lectura) -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etLocalidad"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/perfil_localidad"
+                android:enabled="false"
+                android:padding="14dp"
+                android:layout_marginTop="12dp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textColorHint="?android:attr/textColorHint" />
+
+            <!-- Provincia (solo lectura) -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etProvincia"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/perfil_provincia"
+                android:enabled="false"
+                android:padding="14dp"
+                android:layout_marginTop="12dp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textColorHint="?android:attr/textColorHint" />
+
+            <!-- País (solo lectura) -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etPais"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/perfil_pais"
+                android:enabled="false"
+                android:padding="14dp"
+                android:layout_marginTop="12dp"
+                android:textColor="?android:attr/textColorSecondary"
+                android:textColorHint="?android:attr/textColorHint" />
+
+            <!-- Teléfono (EDITABLE) -->
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/etTelefono"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/perfil_telefono_label"
+                android:inputType="phone"
+                android:padding="14dp"
+                android:layout_marginTop="12dp" />
+
+            <!-- Error teléfono -->
+            <TextView
+                android:id="@+id/tvErrorTelefono"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/perfil_error_telefono"
+                android:textSize="12sp"
+                android:textColor="@android:color/holo_red_dark"
+                android:visibility="gone"
+                android:layout_marginTop="4dp" />
+
+            <!-- Botón Guardar Cambios -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGuardar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/perfil_guardar"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="24dp"
+                app:cornerRadius="12dp"
+                app:backgroundTint="@color/md_primary" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</LinearLayout>

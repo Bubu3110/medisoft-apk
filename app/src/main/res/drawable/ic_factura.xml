@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Ticket principal -->
+    <path
+        android:fillColor="#0BA89B"
+        android:pathData="M14,2H6C4.895,2 4,2.895 4,4V20C4,21.105 4.895,22 6,22H18C19.105,22 20,21.105 20,20V8L14,2Z"/>
+
+    <!-- Líneas de detalle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9,10H15V11H9V10ZM9,13H15V14H9V13ZM9,16H12V17H9V16Z"/>
+
+    <!-- Check de pago -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M9,19L10.41,20.41L13.5,17.32L15.91,19.73L17.32,18.32L13.5,14.5L9,19Z"/>
+
+</vector>

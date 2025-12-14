@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Fondo del círculo -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/md_surface" />
+        </shape>
+    </item>
+
+    <!-- Logo original: centrado, sin estirar, recortado en círculo -->
+    <item
+        android:width="154dp"
+        android:height="154dp"
+        android:gravity="center">
+        <bitmap
+            android:src="@drawable/logo"
+            android:gravity="center"
+            android:antialias="true"
+            android:filter="true" />
+    </item>
+
+    <!-- Borde verde (3dp) -->
+    <item
+        android:width="160dp"
+        android:height="160dp"
+        android:gravity="center">
+        <shape android:shape="oval">
+            <stroke
+                android:width="3dp"
+                android:color="@color/md_primary" />
+            <solid android:color="@android:color/transparent" />
+        </shape>
+    </item>
+
+</layer-list>

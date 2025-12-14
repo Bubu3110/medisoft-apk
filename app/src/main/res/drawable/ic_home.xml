@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Casa principal -->
+    <path
+        android:fillColor="#0BA89B"
+        android:pathData="M3,12L12,3L21,12V20C21,20.552 20.552,21 20,21H16V15H8V21H4C3.448,21 3,20.552 3,20V12Z"/>
+
+    <!-- "M" de Medisoft en la puerta -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,15H11V18H10V15ZM13,15H14V18H13V15ZM11.5,15V18H12.5V15H11.5Z"/>
+
+</vector>

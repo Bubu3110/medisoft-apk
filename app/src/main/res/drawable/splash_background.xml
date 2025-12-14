@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Fondo liso de la pantalla de inicio -->
+    <item android:drawable="@color/md_background" />
+
+    <!-- Logo de Medisoft centrado -->
+    <item>
+        <bitmap
+            android:src="@drawable/logo"
+            android:gravity="center" />
+    </item>
+
+</layer-list>

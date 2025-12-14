@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Layout para cada ítem de factura en el RecyclerView.
+
+    Muestra los datos de una factura:
+      - Número de factura y estado (primera fila)
+      - Fecha de emisión
+      - Fecha de vencimiento
+      - Monto total y botón Pagar
+
+    Los datos se cargan dinámicamente desde la API (facturas.php).
+    El monto que se muestra es el real de la factura del usuario.
+
+
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:background="@drawable/bg_home_button"
+    android:padding="12dp"
+    android:orientation="vertical">
+
+    <!-- ==========================================
+         PRIMERA FILA: Número de factura + Estado
+         ========================================== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Número de factura (ej: "Factura #00000004") -->
+        <TextView
+            android:id="@+id/tvNumeroFactura"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text=""
+            tools:text="Factura #0001"
+            android:textStyle="bold"
+            android:textColor="#1A3C5E"
+            android:textSize="14sp" />
+
+        <!-- Estado de la factura (Pendiente, Pagada, Vencida) -->
+        <TextView
+            android:id="@+id/tvEstadoFactura"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            tools:text="Pendiente"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            android:textColor="#F9A825" />
+    </LinearLayout>
+
+    <!-- ==========================================
+         FECHAS
+         ========================================== -->
+
+    <!-- Fecha de emisión de la factura -->
+    <TextView
+        android:id="@+id/tvFechaEmision"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text=""
+        tools:text="Emisión: 2025-11-01"
+        android:textSize="12sp"
+        android:textColor="#607080" />
+
+    <!-- Fecha de vencimiento -->
+    <TextView
+        android:id="@+id/tvFechaVencimiento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        tools:text="Vence: 2025-11-15"
+        android:textSize="12sp"
+        android:textColor="#607080" />
+
+    <!-- ==========================================
+         MONTO + BOTÓN PAGAR
+         ========================================== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- Monto total de la factura (viene de la API) -->
+        <TextView
+            android:id="@+id/tvMontoFactura"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text=""
+            tools:text="$ 10.000,00"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#1A3C5E" />
+
+        <!-- Botón para ir a pagar la factura -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPagarFactura"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/factura_pagar"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:paddingLeft="16dp"
+            android:paddingRight="16dp"
+            style="@style/Widget.MaterialComponents.Button"
+            app:cornerRadius="12dp"
+            app:backgroundTint="@color/md_primary" />
+    </LinearLayout>
+
+</LinearLayout>

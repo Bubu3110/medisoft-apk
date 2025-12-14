@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App -->
+    <string name="app_name">Medisoft Mobile</string>
+
+    <!-- Login -->
+    <string name="login">Login</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <!-- I use this for CUIL or ID number of the account holder -->
+    <string name="dni">National ID / Tax ID (CUIT/CUIL)</string>
+    <string name="forgot_password">Forgot your password?</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="welcome">Welcome!</string>
+    <string name="error_login">Login error</string>
+    <string name="toggle_language">EN / ES</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- Login subtitle -->
+    <string name="login_subtitle">Management software for health insurers</string>
+
+    <!-- Forgot password screen -->
+    <string name="forgot_password_title">Reset password</string>
+    <string name="forgot_password_subtitle">
+        Enter your registered email and I will send you a link to reset your password.
+    </string>
+    <string name="forgot_password_button">Send instructions</string>
+    <string name="forgot_password_back_to_login">Back to login</string>
+
+    <!-- Register -->
+    <string name="register">Register</string>
+    <string name="register_title">Create account</string>
+    <!-- Business name or company name of the client -->
+    <string name="full_name">Business name / Company</string>
+    <string name="phone">Phone</string>
+    <string name="confirm_password">Confirm password</string>
+
+    <!-- Home / navigation -->
+    <string name="home_title">Welcome to Medisoft</string>
+    <string name="logout">Log Out</string>
+    <string name="logout_tap">Log out</string>
+
+    <string name="facturas">Invoices</string>
+    <string name="pagos">Payments</string>
+    <string name="soporte">Support</string>
+    <string name="perfil">Profile</string>
+    <string name="incidentes">Incidents</string>
+    <string name="chatbot">Chatbot</string>
+    <string name="ayuda">Help</string>
+
+    <!-- Profile -->
+    <string name="perfil_titulo">My Profile</string>
+    <string name="perfil_guardar">Save Changes</string>
+    <string name="perfil_telefono_label">Phone</string>
+    <string name="perfil_error_telefono">Enter a valid phone number</string>
+    <string name="perfil_actualizado">Phone updated successfully</string>
+
+    <string name="perfil_nombre_empresa">Name / Business name</string>
+    <string name="perfil_cuit">Tax ID</string>
+    <string name="perfil_calle">Street</string>
+    <string name="perfil_numero">Number</string>
+    <string name="perfil_localidad">City</string>
+    <string name="perfil_provincia">State</string>
+    <string name="perfil_pais">Country</string>
+
+    <!-- Profile - Errors and states -->
+    <string name="guardando">Saving…</string>
+    <string name="error_sesion_invalida">Error: invalid session</string>
+    <string name="error_procesar_respuesta">Error processing response</string>
+    <string name="error_servidor">Server error (%d)</string>
+    <string name="error_conexion">Connection error</string>
+
+    <!-- Generic -->
+    <string name="volver">Back</string>
+
+    <!-- Payments -->
+    <string name="pagos_instruccion">
+        Scan the QR code or make a bank transfer to the alias micaeladaniela.mp to pay your invoice.
+    </string>
+
+    <string name="pagos_qr_titulo">Payment QR code</string>
+
+    <string name="pagos_qr_descripcion">
+        QR code to pay using your bank or wallet.
+    </string>
+
+    <string name="pagos_qr_detalle">
+        You can use the QR or make a transfer to the alias micaeladaniela.mp. Once the transfer is done, mark the payment as done from this screen. The confirmation will be checked by the Medisoft admin team.
+    </string>
+
+    <string name="pagos_marcar_realizado">Mark transfer as done</string>
+
+    <!-- Payment history -->
+    <string name="historial_pagos_titulo">Payment history</string>
+
+    <string name="historial_pagos_descripcion">
+        Here you can see the status of your payments: pending, approved or rejected.
+    </string>
+    <string name="factura_pagar">Pay</string>
+
+    <!-- Incidents -->
+    <string name="incidente_subtitulo">Fill in the data to register an incident</string>
+    <string name="incidente_titulo">Title</string>
+    <string name="incidente_motivo">Reason</string>
+    <string name="incidente_tipo">Type (Functional, Technical, Administrative)</string>
+    <string name="incidente_descripcion">Description</string>
+    <string name="incidente_adjuntar">Attach image or document</string>
+    <string name="incidente_adjunto_vacio">No file selected</string>
+    <string name="incidente_guardar">Register incident</string>
+    <string name="incidente_mis">My incidents</string>
+
+    <!-- Help -->
+    <string name="imagen_ayuda">Help image</string>
+    <string name="carrusel_ayuda">Help carousel</string>
+    <string name="indicador_carrusel">Carousel page indicator</string>
+    <string name="preguntas_frecuentes">Frequently Asked Questions</string>
+
+</resources>

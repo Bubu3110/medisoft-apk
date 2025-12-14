@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores principales -->
+    <color name="md_primary">#0BA89B</color>
+    <color name="md_on_primary">#00221F</color>
+
+    <!-- Superficies -->
+    <color name="md_surface">#121212</color>
+    <color name="md_on_surface">#EDECEC</color>
+
+    <!-- Variante de superficie -->
+    <color name="md_surface_variant">#1E2A29</color>
+    <color name="md_on_surface_variant">#BFD8D5</color>
+
+    <!-- Fondo oscuro -->
+    <color name="md_background">#0A0A0A</color>
+</resources>

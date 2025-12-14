@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/md_surface"
+    tools:context=".ui.HistorialPagosActivity">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvHistorialTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/historial_pagos_titulo"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/md_primary"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Descripción -->
+    <TextView
+        android:id="@+id/tvHistorialDescripcion"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/historial_pagos_descripcion"
+        android:textSize="14sp"
+        android:textColor="@color/md_on_surface_variant"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Mensaje cuando no hay pagos -->
+    <TextView
+        android:id="@+id/tvSinPagos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:text="Aún no tenés pagos registrados"
+        android:textSize="18sp"
+        android:textColor="@color/md_on_surface_variant"
+        android:gravity="center"
+        android:textStyle="italic"
+        android:visibility="gone"
+        android:drawableTop="@drawable/ic_pago"
+        android:drawablePadding="16dp" />
+
+    <!-- Lista de pagos -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPagos"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:padding="4dp"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+
+    <!-- Botón volver -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnVolverInicioHistorial"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="@string/volver"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:layout_marginTop="24dp"
+        app:cornerRadius="14dp"
+        app:backgroundTint="@color/md_primary"
+        app:icon="@drawable/ic_back_arrow"
+        app:iconGravity="textStart"
+        app:iconPadding="12dp"
+        style="@style/Widget.MaterialComponents.Button" />
+
+</LinearLayout>
