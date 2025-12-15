@@ -1,6 +1,6 @@
 # MEDISOFT Mobile
 
-Aplicación móvil profesional para la gestión médica, administrativa y financiera de obras sociales, prepagas y clínicas.
+Aplicación móvil profesional para la gestión médica, administrativa y financiera de obras sociales y prepagas .
 
 ## 📋 Descripción
 
